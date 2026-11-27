@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+audit.html
+demo-before.html
+demo-after.html
